@@ -1,5 +1,5 @@
 # Hi there👋, I'm Ankita Mathur
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Azure+Cloud+Computing+%7C+AZ-900+Certified;Learning+Quality+Analaysis+software+testing;Learning+SQL+and+Data+Analysis;Learning+Power+BI+%7C+Data+Enthusiast;Turning+Data+into+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Aspiring+Quality+Analyst;Aspiring+software+tester;Azure+Cloud+Computing+%7C+AZ-900+Certified;Learning+Quality+Analaysis+software+testing;Learning+SQL+and+Data+Analysis;Learning+Power+BI+%7C+Data+Enthusiast;Turning+Data+into+Insights" alt="Typing SVG" />
 
 ##  About Me
 I am a **Technical Support Representative transitioning into Software tester/Quality Analyst**, with over **2.5+ years of experience** in technical troubleshooting and customer-facing roles at **Hewlett Packard and Alorica**.
