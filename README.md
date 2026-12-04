@@ -1,9 +1,9 @@
 # Hi there👋, I'm Ankita Mathur
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Azure+Cloud+Computing+%7C+AZ-900+Certified;Learning+SQL+and+Data+Analysis;Learning+Power+BI+%7C+Data+Enthusiast;Turning+Data+into+Insights" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Azure+Cloud+Computing+%7C+AZ-900+Certified;Learning+Quality+Analaysis+software+testing;Learning+SQL+and+Data+Analysis;Learning+Power+BI+%7C+Data+Enthusiast;Turning+Data+into+Insights" alt="Typing SVG" />
 
 ##  About Me
-I am a **Technical Support Representative transitioning into Data Analysis**, with over **2+ years of experience** in technical troubleshooting and customer-facing roles at **Hewlett Packard**.
-### I am passionate about **learning data analysis** because it turns data into meaningful insights. Currently building strong foundations in SQL and data analysis through hands-on learning and projects. I have hands on experience in POWER BI through beginner Power BI project tutorials.
+I am a **Technical Support Representative transitioning into Software tester/Quality Analyst**, with over **2.5+ years of experience** in technical troubleshooting and customer-facing roles at **Hewlett Packard and Alorica**.
+### I am passionate about **learning Quality analysis** because it involves problem solving, attention to detail, and improving product quality. Currently building strong foundations in software testing, SQL, Python through hands-on learning and projects via Coursera . Recently worked for a company where i provided support in application defect triage—replicating user-reported bugs via in-app impersonation tools, isolating software defects from client-side browser issues, and documenting structured bug reports (reproduction steps, expected vs. actual results) in Salesforce for Jira engineering escalation
 ## Certifications
  ![Microsoft Certified](https://img.shields.io/badge/Microsoft-Certified%20AZ--900-005BA1?style=for-the-badge&logo=microsoft&logoColor=white)
 
@@ -14,10 +14,10 @@ I am a **Technical Support Representative transitioning into Data Analysis**, wi
 **Electronics and Communication Engineering (ECE)**  
 ## Learning & Development
 - [Tech Stack](#tech-stack)
+- [ QA / Software Tester Professional Certificate ](#QA-learning-progress)
 - [SQL Learning Progress](#sql-learning-progress)
 - [Skills](#skills)
   - [Cloud Computing](#cloud-computing)
-  - [Data Analysis](#data-analysis)
   - [Data Visualization](#data-visualization)
 - [Projects](#projects)
 - [Connect With Me](https://www.linkedin.com/in/ankita-mathur-439969362/)
