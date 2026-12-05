@@ -14,7 +14,7 @@ I am a **Technical Support Representative transitioning into Software tester/Qua
 **Electronics and Communication Engineering (ECE)**  
 ## Learning & Development
 - [Tech Stack](#tech-stack)
-- [ QA / Software Tester Professional Certificate ](#QA-learning-progress)
+- [QA / Software Tester Professional Certificate ](#QA-learning-progress)
 - [SQL Learning Progress](#sql-learning-progress)
 - [Skills](#skills)
   - [Cloud Computing](#cloud-computing)
@@ -24,10 +24,15 @@ I am a **Technical Support Representative transitioning into Software tester/Qua
 ---
 ## Tech Stack
 ![Microsoft Azure AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![QA/Software tester](https://img.shields.io/badge/software tester-4479A1?style=flat&logo=QA&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+---
+## SQL Learning Progress
+- ![microsfot junior QA/software testing professiona lcertification course](https://img.shields.io/badge/Coursera-Microsoft%20junior%20QA%20/software%20%7C%20testing%20professional%20certificate-blueviolet?style=for-the-badge&logo=Coursera&logoColor=white)
+![Learning QA](https://img.shields.io/badge/Currently%20Learning-beginner%20Level%2software testing-informational?style=for-the-badge&logo=mysql&logoColor=white)
 ---
 ## SQL Learning Progress
 - ![SQL Bootcamp](https://img.shields.io/badge/Udemy-The%20Complete%20SQL%20Bootcamp%20%7C%20Baraa%20Khatib%20Salkini-blueviolet?style=for-the-badge&logo=udemy&logoColor=white)
