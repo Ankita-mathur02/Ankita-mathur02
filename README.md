@@ -24,7 +24,7 @@ I am a **Technical Support Representative transitioning into Software tester/Qua
 ---
 ## Tech Stack
 ![Microsoft Azure AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![QA/Software tester](https://img.shields.io/badge/software tester-4479A1?style=flat&logo=QA&logoColor=white)
+![Software tester](https://img.shields.io/badge/software tester-4479A1?style=flat&logo=QA&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
