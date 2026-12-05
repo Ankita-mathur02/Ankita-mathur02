@@ -14,7 +14,6 @@ I am a **Technical Support Representative transitioning into Software tester/Qua
 **Electronics and Communication Engineering (ECE)**  
 ## Learning & Development
 - [Tech Stack](#tech-stack)
-- [QA / Software Tester Professional Certificate ](#QA-learning-progress)
 - [Software Tester Professional Certificate](https://github.com)
 - [SQL Learning Progress](#sql-learning-progress)
 - [Skills](#skills)
