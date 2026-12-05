@@ -31,7 +31,7 @@ I am a **Technical Support Representative transitioning into Software tester/Qua
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 ---
 ## SQL Learning Progress
-- ![microsfot junior QA/software testing professiona lcertification course](https://img.shields.io/badge/Coursera-Microsoft%20junior%20QA%20/software%20%7C%20testing%20professional%20certificate-blueviolet?style=for-the-badge&logo=Coursera&logoColor=white)
+- ![microsoft junior QA/software testing professional certification course](https://img.shields.io/badge/Coursera-Microsoft%20junior%20QA%20/software%20%7C%20testing%20professional%20certificate-blueviolet?style=for-the-badge&logo=Coursera&logoColor=white)
 ![Learning QA](https://img.shields.io/badge/Currently%20Learning-beginner%20Level%2software testing-informational?style=for-the-badge&logo=mysql&logoColor=white)
 ---
 ## SQL Learning Progress
